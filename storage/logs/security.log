@@ -1,0 +1,65 @@
+[2026-03-25 08:41:52] Failed login attempt for email: root@konverpro.id
+[2026-03-25 08:42:13] Failed login attempt for email: root@konverpro.id
+[2026-03-25 08:44:46] Successful login for user ID: 1
+[2026-03-25 09:22:14] User logged out ID: 1
+[2026-03-25 11:48:23] Successful login for user ID: 1
+[2026-03-25 17:10:37] User logged out ID: 1
+[2026-03-25 17:10:48] Successful login for user ID: 2
+[2026-03-25 22:08:38] Admin PT (ID Kampus: 2) mengajukan Top Up sebesar 5000000
+[2026-03-25 22:09:11] User logged out ID: 2
+[2026-03-25 22:09:14] Successful login for user ID: 1
+[2026-03-25 22:10:02] User logged out ID: 1
+[2026-03-25 22:10:15] Failed login attempt for email: siberasia@unsia.ac.id
+[2026-03-25 22:10:22] Successful login for user ID: 1
+[2026-03-25 22:10:38] User logged out ID: 1
+[2026-03-25 22:10:44] Successful login for user ID: 2
+[2026-03-25 22:30:58] User logged out ID: 2
+[2026-03-25 22:31:06] Successful login for user ID: 3
+[2026-03-25 22:55:49] User logged out ID: 3
+[2026-03-25 22:56:06] Successful login for user ID: 2
+[2026-03-25 22:57:33] User logged out ID: 2
+[2026-03-25 22:57:35] Successful login for user ID: 2
+[2026-03-25 22:57:54] User logged out ID: 2
+[2026-03-25 22:58:01] Successful login for user ID: 1
+[2026-03-25 23:00:21] User logged out ID: 1
+[2026-03-25 23:00:25] Successful login for user ID: 2
+[2026-03-25 23:07:39] User logged out ID: 2
+[2026-03-25 23:07:49] Failed login attempt for email: kaprodisi@unsia.ac.id
+[2026-03-25 23:07:56] Successful login for user ID: 3
+[2026-03-25 23:12:30] Kaprodi (ID: 3) melakukan import batch 59 Mata Kuliah.
+[2026-03-25 23:18:31] User logged out ID: 3
+[2026-03-25 23:18:33] Successful login for user ID: 2
+[2026-03-25 23:18:38] User logged out ID: 2
+[2026-03-25 23:18:43] Successful login for user ID: 2
+[2026-03-25 23:19:04] User logged out ID: 2
+[2026-03-25 23:19:09] Successful login for user ID: 1
+[2026-03-25 23:19:59] User logged out ID: 1
+[2026-03-25 23:20:09] Successful login for user ID: 4
+[2026-03-25 23:29:00] Staf PMB (ID: 4) melakukan konversi AI untuk mhs: PIAN SOPIAN
+[2026-03-25 23:44:18] Staf PMB (ID: 4) melakukan konversi AI untuk mhs: PIAN SOPIAN
+[2026-03-25 23:44:44] User logged out ID: 4
+[2026-03-25 23:44:54] Successful login for user ID: 3
+[2026-03-25 23:45:16] Kaprodi (ID: 3) memvalidasi pendaftar ID: APL_2603256568 menjadi status: Approved
+[2026-03-25 23:45:57] Kaprodi (ID: 3) memvalidasi pendaftar ID: APL_2603254513 menjadi status: Rejected
+[2026-03-26 08:08:55] Successful login for user ID: 2
+[2026-03-26 09:29:29] Admin PT (ID Kampus: 2) mengajukan Top Up sebesar 15000000
+[2026-03-26 09:35:03] User logged out ID: 2
+[2026-03-26 09:35:08] Successful login for user ID: 1
+[2026-03-26 09:35:20] Top Up Approved ID Transaksi: 2 sebesar 15000000
+[2026-03-26 09:35:24] User logged out ID: 1
+[2026-03-26 09:35:31] Successful login for user ID: 2
+[2026-03-26 09:38:41] User logged out ID: 2
+[2026-03-26 09:38:47] Successful login for user ID: 3
+[2026-04-08 14:15:21] Successful login for user ID: 1
+[2026-04-08 14:15:24] Failed login attempt for email: root@konverpro.id
+[2026-04-08 14:15:47] User logged out ID: 1
+[2026-04-08 14:16:03] Successful login for user ID: 3
+[2026-04-08 14:16:27] User logged out ID: 3
+[2026-04-08 14:16:32] Successful login for user ID: 4
+[2026-04-08 14:17:39] User logged out ID: 4
+[2026-04-08 14:17:44] Successful login for user ID: 3
+[2026-04-08 14:18:22] User logged out ID: 3
+[2026-04-08 14:18:27] Successful login for user ID: 4
+[2026-04-08 14:18:58] Staf PMB (ID: 4) melakukan konversi AI untuk mhs: PIAN SOPIAN
+[2026-04-08 14:19:28] User logged out ID: 4
+[2026-04-08 14:19:35] Successful login for user ID: 3
